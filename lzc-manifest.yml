@@ -56,8 +56,8 @@ application:
 services:
   gitearunner:
     # The shared action replaces this with the verified LazyCat registry image.
-    # upstream: ttl.sh/lazycat-gitearunner-dd7d9c181618:24h@sha256:c3fcf50076ecc24226aac5d73764cc2dc76cb75bb405cbfffaa57206a07298e2
-    image: registry.lazycat.cloud/peter/lazycat-gitearunner-dd7d9c181618:f8eb7610a8aea4e5
+    # upstream: ttl.sh/lazycat-gitearunner-33e3e3b16776:24h@sha256:005d9f257f0fe68aa92f1374c9662437f091500bda3711c2d522f336d7fb50ce
+    image: registry.lazycat.cloud/peter/lazycat-gitearunner-33e3e3b16776:fb83ca18ea90876e
     binds:
       - /lzcapp/var/data:/data
     environment:

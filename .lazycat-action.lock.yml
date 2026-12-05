@@ -1,31 +1,28 @@
 version: 2
 source:
     kind: git
-    version: 6.1.0
-    ref: refs/tags/v6.1.0
-    revision: a8d0d8a7e0836df7fc1d8c02139d31a31b1efa31
-    tag: v6.1.0
-fingerprint: sha256:dd7d9c1816187cb8061bda323e7247b2353086ecbd2b4d55c8cd47df3129c552
-status: submitted
+    version: 6.2.0
+    ref: refs/tags/v6.2.0
+    revision: c9573bd8af114ae9336b82ec51b8b529a3a70ec6
+    tag: v6.2.0
+fingerprint: sha256:33e3e3b167761497453b83525cdcdfebb6d1e41f919e548ed812a4255f7c9eca
+status: packaged
 images:
     - id: gitearunner
-      source_ref: ttl.sh/lazycat-gitearunner-dd7d9c181618:24h@sha256:c3fcf50076ecc24226aac5d73764cc2dc76cb75bb405cbfffaa57206a07298e2
-      source_digest: sha256:c3fcf50076ecc24226aac5d73764cc2dc76cb75bb405cbfffaa57206a07298e2
-      runtime_ref: registry.lazycat.cloud/peter/lazycat-gitearunner-dd7d9c181618:f8eb7610a8aea4e5
+      source_ref: ttl.sh/lazycat-gitearunner-33e3e3b16776:24h@sha256:005d9f257f0fe68aa92f1374c9662437f091500bda3711c2d522f336d7fb50ce
+      source_digest: sha256:005d9f257f0fe68aa92f1374c9662437f091500bda3711c2d522f336d7fb50ce
+      runtime_ref: registry.lazycat.cloud/peter/lazycat-gitearunner-33e3e3b16776:fb83ca18ea90876e
 application:
     package: cloud.lazycat.app.gitearunner
-    version: 6.1.0
-    lpk_sha256: 9eefc979b0286936257f460b646c2064fdef6e85d98c610dfd61b32ce519f778
+    version: 6.2.0
+    lpk_sha256: 353b2bea3a744127d95d95b564175aaefb4cca6578d3e52741c60efab5bbb0f7
     changelog: |-
-        Upstream 6.1.0 (since 6.0.1)
-        - enhance: run JavaScript actions on a pinned Node.js (#1400)
-        - fix: composite action masks, systempaths option and locked action clones (#1424)
-        - fix: upload artifacts directly when jobs cannot reach the runner's cache (#1425)
-        - enhance: add host.stable_workdir for predictable host job paths (#1402)
-        - chore(deps): update dependencies (#1422)
-        - feat: add `runner.action_replacements` to rewrite step `uses` (#1417)
-        - enhance: align job execution closer to GitHub Actions (#1421)
-packaged_at: 2026-11-28T10:54:09.679022916Z
+        Upstream 6.2.0 (since 6.1.0)
+        - fix: leave out the post step of a composite action whose steps have none (#1433)
+        - fix: harden job isolation and bound runner memory (#1434)
+        - enhance: add `latest` to `runner.node_version` (#1429)
+        - chore(deps): update dependencies (#1428)
+packaged_at: 2026-12-05T11:12:15.81818327Z
 reviews:
     - id: 24050
       source:
