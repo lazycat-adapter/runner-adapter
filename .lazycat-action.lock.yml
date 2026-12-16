@@ -6,7 +6,7 @@ source:
     revision: b4bb18ff69119490106663b910ed95e106311284
     tag: v6.2.1
 fingerprint: sha256:5227a02eb6ad14145822b77ad6b3155e4696981cf0038492331ee074b7c50861
-status: packaged
+status: submitted
 images:
     - id: gitearunner
       source_ref: ttl.sh/lazycat-gitearunner-5227a02eb6ad:24h@sha256:4de412d038062b62510c0683a941591bf39952806b90003d7766a80602258c68
@@ -68,3 +68,17 @@ reviews:
       created_at: 2026-12-05T11:12:32.349Z
       submitted_at: 2026-12-05T11:12:32.472903879Z
       checked_at: 2026-12-06T10:47:01.942106898Z
+    - id: 25541
+      source:
+        kind: git
+        version: 6.2.1
+        ref: refs/tags/v6.2.1
+        revision: b4bb18ff69119490106663b910ed95e106311284
+        tag: v6.2.1
+      fingerprint: sha256:5227a02eb6ad14145822b77ad6b3155e4696981cf0038492331ee074b7c50861
+      application_version: 6.2.1
+      lpk_sha256: 3eedf496364f0565f06a8a6166ac33fad8f5f4592bd04153888e26465e79038b
+      status: waiting
+      created_at: 2026-12-16T13:47:55.865Z
+      submitted_at: 2026-12-16T13:47:55.993860625Z
+      checked_at: 2026-12-16T13:47:55.993861196Z
