@@ -1,28 +1,29 @@
 version: 2
 source:
     kind: git
-    version: 6.2.0
-    ref: refs/tags/v6.2.0
-    revision: c9573bd8af114ae9336b82ec51b8b529a3a70ec6
-    tag: v6.2.0
-fingerprint: sha256:33e3e3b167761497453b83525cdcdfebb6d1e41f919e548ed812a4255f7c9eca
-status: submitted
+    version: 6.2.1
+    ref: refs/tags/v6.2.1
+    revision: b4bb18ff69119490106663b910ed95e106311284
+    tag: v6.2.1
+fingerprint: sha256:5227a02eb6ad14145822b77ad6b3155e4696981cf0038492331ee074b7c50861
+status: packaged
 images:
     - id: gitearunner
-      source_ref: ttl.sh/lazycat-gitearunner-33e3e3b16776:24h@sha256:005d9f257f0fe68aa92f1374c9662437f091500bda3711c2d522f336d7fb50ce
-      source_digest: sha256:005d9f257f0fe68aa92f1374c9662437f091500bda3711c2d522f336d7fb50ce
-      runtime_ref: registry.lazycat.cloud/peter/lazycat-gitearunner-33e3e3b16776:fb83ca18ea90876e
+      source_ref: ttl.sh/lazycat-gitearunner-5227a02eb6ad:24h@sha256:4de412d038062b62510c0683a941591bf39952806b90003d7766a80602258c68
+      source_digest: sha256:4de412d038062b62510c0683a941591bf39952806b90003d7766a80602258c68
+      runtime_ref: registry.lazycat.cloud/peter/lazycat-gitearunner-5227a02eb6ad:9fec9004b34b7082
 application:
     package: cloud.lazycat.app.gitearunner
-    version: 6.2.0
-    lpk_sha256: 353b2bea3a744127d95d95b564175aaefb4cca6578d3e52741c60efab5bbb0f7
+    version: 6.2.1
+    lpk_sha256: 3eedf496364f0565f06a8a6166ac33fad8f5f4592bd04153888e26465e79038b
     changelog: |-
-        Upstream 6.2.0 (since 6.1.0)
-        - fix: leave out the post step of a composite action whose steps have none (#1433)
-        - fix: harden job isolation and bound runner memory (#1434)
-        - enhance: add `latest` to `runner.node_version` (#1429)
-        - chore(deps): update dependencies (#1428)
-packaged_at: 2026-12-05T11:12:15.81818327Z
+        Upstream 6.2.1 (since 6.2.0)
+        - fix(deps): update dependencies (#1441)
+        - chore(deps): update dependencies (#1438)
+        - enhance: download Node.js for Linux on s390x (#1435)
+        - fix: keep docker connections over ssh alive when host steps end (#1437)
+        - chore: name pinned Node.js builds nodejs in Renovate (#1436)
+packaged_at: 2026-12-16T13:47:36.368312491Z
 reviews:
     - id: 24050
       source:
